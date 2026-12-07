@@ -1,4 +1,0 @@
-{
-  "default": { "version": "1.40.2-OTA", "url": "firmware/rs1_std_1.40.2-OTA.bin", "sha256": "2834a203096d472ad8098a46e83ca02a42bf35e9c1af285925de2f99023a66d0" },
-  "devices": {}
-}

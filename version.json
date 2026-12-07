@@ -1,4 +1,0 @@
-{
-  "default": { "version": "1.36.2", "url": "firmware/rs1_std_1.36.2.bin", "sha256": "1f586dee840edf9bf8c2ecc04debc22e5071d20e96809da55c8d5b71064aada2" },
-  "devices": {}
-}
